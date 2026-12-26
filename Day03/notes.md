@@ -112,7 +112,7 @@ Output:
 
 Tokens are the smallest individual units in a programming language.
 
-There are **5 types of tokens in Java:**
+# There are 5 types of tokens in Java:-
 
 1. Keywords
 2. Identifiers
@@ -120,7 +120,7 @@ There are **5 types of tokens in Java:**
 4. Separators
 5. Comments
 
-**1. Keywords**
+# 1. Keywords
 
 - Keywords are reserved words in Java.
 - These words already have a predefined meaning in Java.
@@ -140,7 +140,7 @@ else
 
 - java have 53+ keywords.
 
-**2. Identifiers**
+# 2. Identifiers
 
 - The name given by a programmer to a Java element is known as an identifier.
 - We can give names to programming components such as classes, methods and variables.

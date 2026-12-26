@@ -1,5 +1,5 @@
 # Types Of Tokens:-
-# Literals:- 
+# 3. Literals:- 
 - literals are nothing but the data, which is given by programmer to the program.
 
 # Types of Literals:-
@@ -21,11 +21,11 @@
 - When we have logical data where we can get only two options yes or no we should be
   use Boolean literal.
   
-# Separator:- 
+# 4. Separator:- 
 ex.
 {} , [] , () , ; , :
 
-# Comments:-
+# 5. Comments:-
 - Comments are nothing but the line which is ignore by compiler.
   1) Single Line Comment:-
      using // slashs.
